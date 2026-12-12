@@ -3,164 +3,324 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Features and Text Formats · Text Case</title>
-<meta name="description" content="Explore 77 built-in text formats, Scratchpad, reusable flows, on-device AI, the Mac menu bar picker, Shortcuts and more.">
+<title>All 77 formats and features — Text Case</title>
+<meta name="description" content="Explore real examples from all 77 built-in formats, editable flows, AI Transform, Shortcuts and the Mac clipboard picker.">
 <link rel="canonical" href="https://textcase.app/features/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://textcase.app/features/">
-<meta property="og:title" content="Features and Text Formats · Text Case">
-<meta property="og:description" content="Browse Text Case’s formats and see how to combine them into reusable workflows.">
-<meta property="og:image" content="https://textcase.app/assets/social-text-case.jpg">
+<meta property="og:title" content="All 77 formats and features — Text Case">
+<meta property="og:description" content="Explore real examples from all 77 built-in formats, editable flows, AI Transform, Shortcuts and the Mac clipboard picker.">
+<meta property="og:image" content="https://textcase.app/assets/studio/social.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Text Case icon and wordmark surrounded by blue and red folded pages.">
-<meta name="twitter:image" content="https://textcase.app/assets/social-text-case.jpg">
-<meta name="twitter:image:alt" content="Text Case icon and wordmark surrounded by blue and red folded pages.">
+<meta property="og:image:alt" content="Text Case for iPhone, iPad and Mac. One paste. 77 formats.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://textcase.app/assets/studio/social.jpg">
 <link rel="icon" href="../assets/favicon.png">
-<link rel="stylesheet" href="../styles.css">
-<script src="../script.js" defer></script>
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/studio/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/studio/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../themes.css">
+<link rel="stylesheet" href="../styles.css">
 <script src="../theme.js"></script>
+<script defer src="../script.js"></script>
 </head>
-<body>
+<body class="features">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><div class="wrap nav">
-  <a class="brand" href="../"><span class="twin-pages" aria-hidden="true"><i></i><i></i></span>Text Case</a>
-  <nav aria-label="Main navigation"><a href="./" aria-current="page">Features</a><a href="../#flows">Flows</a><a href="../release-notes/">What’s New</a><a href="../press/">Press Kit</a></nav>
-  <a class="button nav-download" href="../#download">Download <span aria-hidden="true">↓</span></a>
-</div>  <div class="wrap appearance-controls" hidden>
-    <label>Theme
-      <select data-theme-picker>
-        <option value="signature">Signature</option>
-        <option value="plum">Plum</option>
-        <option value="ember">Ember</option>
-        <option value="woodland">Woodland</option>
-      </select>
-    </label>
-    <label>Appearance
-      <select data-appearance-picker>
-        <option value="system">System</option>
-        <option value="light">Light</option>
-        <option value="dark">Dark</option>
-      </select>
-    </label>
-  </div>
-</header>
-<main id="main" class="feature-details">
-  <section class="showcase-hero">
-    <div class="wrap showcase-lead">
-      <div>
-        <h1>Goodbye, messy text.</h1>
-        <p>Paste what you have. See what you can turn it into. Save the edits you’ll want to use again.</p>
-        <div class="download-row">
-          <a class="button primary" href="#formats">Try a format <span aria-hidden="true">↓</span></a>
-          <a class="button secondary" href="#build-flows">See how flows work</a>
-        </div>
-      </div>
-      <figure class="device-stage">
-        <div class="device-tablet crop-ipad"><img src="../assets/signature-light-scratchpad.webp" data-themed-scratchpad="../assets/" alt="Text Case Scratchpad with live text transformations" width="1600" height="1135" fetchpriority="high"></div>
-        <div class="device-phone crop-iphone"><img src="../assets/iphone-template.webp" alt="Clean a List template preview on iPhone" width="832" height="1808"></div>
-      </figure>
-    </div>
-  </section>
-  <div class="wrap showcase-body">
-  <nav class="feature-jump" aria-label="On this page">
-    <a href="#formats">Text formats</a><a href="#scratchpad">Scratchpad</a><a href="#build-flows">Flows and templates</a><a href="#ai">AI Transform</a><a href="#automation">Automation</a><a href="#storage">Flow storage</a>
+<header class="mast"><div class="wrap top">
+  <a class="mark" href="../"><img src="../assets/icon.png" alt="" width="40" height="40">Text Case</a>
+  <nav id="nav" aria-label="Main">
+    <a href="../features/" aria-current="page">Features</a>
+    <a href="../#apps">Apps</a>
+    <a href="../#flows">Flows</a>
+    <a href="../#themes">Themes</a>
+    <a href="../release-notes/">What’s new</a>
+    <a href="../help/">Help</a>
   </nav>
-
-  <section id="formats">
-    <h2>77 built-in formats</h2>
-    <p class="feature-intro">From headline styles to JSON, there’s a format for the little edits that add up. Try a few here.</p>
-    <div class="format-demo">
-      <fieldset class="format-options">
-        <legend>Choose a format</legend>
-        <label><input type="radio" name="format-example" value="slug" checked> URL Slug</label>
-        <label><input type="radio" name="format-example" value="snake"> Snake Case</label>
-        <label><input type="radio" name="format-example" value="markdown"> Markdown List</label>
-        <label><input type="radio" name="format-example" value="json"> Format JSON</label>
-      </fieldset>
-      <div class="format-sample"><span>Input</span><pre id="format-input">A Better Way to Edit Text</pre></div>
-      <div class="format-sample format-result"><span>Result</span><pre id="format-output" aria-live="polite">a-better-way-to-edit-text</pre></div>
-    </div>
-    <div class="format-grid">
-      <article><h3>Headlines and casing</h3><p>Title case for AP, APA, AMA, Bluebook, Chicago, The Guardian, MLA, The New York Times and Wikipedia. Switch to sentence case, uppercase or lowercase, or capitalise the first letter of each word. Add names and brand spellings to your personal dictionary.</p></article>
-      <article><h3>Whitespace and lists</h3><p>Trim each line, collapse repeated spaces, remove blank or duplicate lines and normalise line endings. Sort lines in either direction, or remove whitespace or line breaks entirely.</p></article>
-      <article><h3>Markdown and HTML</h3><p>Turn pasted lines into a numbered list, a bullet list or a block quote. Wrap a snippet in a code block, convert Markdown to HTML or strip HTML tags.</p></article>
-      <article><h3>Code and JSON</h3><p>Switch between <code>camelCase</code>, <code>PascalCase</code>, <code>snake_case</code> and <code>kebab-case</code>. Indent JSON for reading or minify it for a compact payload.</p></article>
-      <article><h3>URLs and encoding</h3><p>Turn a title into a URL slug, percent-encode or decode text, or convert to and from Base64.</p></article>
-      <article><h3>Counts and hashes</h3><p>Count words, characters or lines. Check character counts without whitespace or line counts without blank lines. Generate hashes including MD5, SHA-256 and SHA-512.</p></article>
-      <article><h3>Punctuation and playful text</h3><p>Switch between smart and straight quotes. Try Unicode styles such as script, small caps, strikethrough and circled letters, or turn words into hashtags or emoji.</p></article>
-    </div>
-  </section>
-
-  <section id="scratchpad" class="feature-story">
-    <div>
-      <h2>Try edits in Scratchpad</h2>
-      <p>Paste text once and compare results from formats and saved flows. Search by name, filter to favourites with the star, or pick a recently used transformation.</p>
-      <ul>
-        <li>Open a complete, selectable preview before copying or sharing.</li>
-        <li>Choose <strong>Use as Input</strong> to carry a result into the next edit. Undo lets you step back.</li>
-        <li>Choose list or grid view. The input and results sit side by side when there’s room, and stack in smaller windows.</li>
-      </ul>
-    </div>
-    <figure class="story-visual visual-blue"><div class="story-screen crop-ipad"><img src="../assets/signature-light-scratchpad.webp" data-themed-scratchpad="../assets/" alt="Text Case Scratchpad with live text transformations" width="1600" height="1135" loading="lazy"></div></figure>
-  </section>
-
-  <section id="build-flows" class="feature-story reverse-story">
-    <div>
-      <h2>Save a sequence as a flow</h2>
-      <p>Chain the edits you repeat. For a newsletter list, trim each line, remove blanks and duplicates, then turn the result into Markdown bullets.</p>
-      <ul>
-        <li>Add a prefix or suffix, replace or remove matching text, or split and join lines with a separator you supply.</li>
-        <li>Reorder numbered steps and preview intermediate results or the final output. Disable a step while keeping its settings.</li>
-        <li>Try five built-in templates for pasted text, headlines, lists, URL slugs and Markdown quotes. Edit the example and copy the result before deciding whether to save a flow.</li>
-      </ul>
-      <p><a class="text-link" href="../#flows">Try a sample flow <span aria-hidden="true">→</span></a></p>
-    </div>
-    <figure class="story-visual visual-red"><div class="story-screen flow-screen"><img src="../assets/flow-hero.webp" alt="Flow builder with input, output and numbered steps you can switch on or off" width="1600" height="1000" loading="lazy"></div></figure>
-  </section>
-
-  <section id="ai" class="feature-story">
-    <div>
-      <h2>Write your own instruction</h2>
-      <p>Ask AI Transform to shorten a paragraph or turn American spelling into British spelling. Generate a result in Scratchpad and review it before copying it or using it as input.</p>
-      <p>For a repeat job, save the prompt as a named AI format and add it to a flow alongside standard steps. Each saved flow step keeps a copy of its prompt.</p>
-      <p>AI generation runs on a supported device with Apple Intelligence enabled and the model available. Run flows with AI steps in the main app.</p>
-    </div>
-    <figure class="story-visual visual-blue"><div class="story-screen crop-ai"><img src="../assets/03-ai-transform.webp" alt="AI Transform with a written instruction and a result ready for review" width="1100" height="1206" loading="lazy"></div></figure>
-  </section>
-
-  <section id="automation">
-    <h2>Use Text Case where you work</h2>
-    <div class="automation-layout">
-    <figure class="story-visual visual-blue"><div class="story-screen crop-menu"><img src="../assets/01-menu-bar.webp" alt="Mac menu bar picker showing text formats and clipboard actions" width="752" height="852" loading="lazy"></div></figure>
-    <div class="automation-copy">
-      <article><h3>Mac menu bar</h3><p>Copy text, press <kbd>⌃⌥⌘T</kbd> and search for a flow or format. Paste the result into the app you were using, or restore your previous clipboard if it still holds that result. You can change the shortcut.</p></article>
-      <article><h3>Share sheet and Shortcuts</h3><p>On iPhone and iPad, select text in another app and choose <strong>Convert Text</strong> in the share sheet. Use supported formats and saved flows in Shortcuts for edits you want to automate.</p></article>
-      <article><h3>Mac Services and terminal</h3><p>Apply supported formats to selected text through macOS Services. The standalone <code>textcase</code> CLI accepts piped text or a direct argument and prints the result for use in scripts.</p></article>
-    </div>
-    </div>
-    <p class="feature-browse"><a class="text-link" href="../help/#mac">Set up the Mac menu bar picker <span aria-hidden="true">→</span></a></p>
-  </section>
-
-  <section id="storage">
-    <h2>Take your flows with you</h2>
-    <p class="feature-intro">Use iCloud Drive to sync flows across devices when available. Back up the whole collection from Flow Storage, or export a single flow to share.</p>
-    <p class="feature-intro">Open a <code>.textcaseflow</code> file in Files or Finder, or drop it onto the Flows list. Each import adds an editable copy and keeps existing flows. Flow Storage also lets you restore the last backup if you need it.</p>
-    <p class="feature-browse"><a class="text-link" href="../help/">Get help with imports and backups <span aria-hidden="true">→</span></a></p>
-  </section>
-
-  <div class="download-row">
-    <a class="button primary" href="../#download">Get Text Case <span aria-hidden="true">→</span></a>
-    <a class="button secondary" href="../release-notes/">What’s new in 2026.1</a>
-  </div>
-  </div>
+  <div class="tools"><a class="btn solid compact" href="#download">Get Text Case <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+  <button type="button" class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+</div></header>
+<main id="main">
+<div class="sub-opening"><div class="wrap"><span class="label">Features</span><h1>Inside <em>Text Case.</em></h1><p class="intro">From the first paste to a whole publishing workflow. Explore every built-in format and what you can do with it.</p><img src="../assets/studio/braces.webp" alt="" class="key sub-key" width="520" height="520" ></div></div>
+ <nav class="sub-nav wrap" aria-label="Sections"><a href="#formats">Formats</a><a href="#scratchpad">Scratchpad</a><a href="#build-flows">Flows</a><a href="#ai">AI Transform</a><a href="#automation">Integration</a><a href="#storage">Flow Storage</a><a href="#settings">Settings</a></nav>
+ <section id="formats" class="catalogue wrap">
+ <div class="catalogue-head"><div><h2>77 <em>formats.</em></h2><p>Open a format to compare the original text and the result.</p></div>
+ <label class="search"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg> <input type="search" id="query" aria-label="Search formats" placeholder="Search by format…" maxlength="120"></label></div>
+ <div class="filters" role="group" aria-label="Filter by topic"><button type="button" data-filter="All" aria-pressed="true">All</button><button type="button" data-filter="Titles" aria-pressed="false">Titles</button><button type="button" data-filter="Writing" aria-pressed="false">Writing</button><button type="button" data-filter="Cleanup" aria-pressed="false">Cleanup</button><button type="button" data-filter="Code" aria-pressed="false">Code</button><button type="button" data-filter="Markdown" aria-pressed="false">Markdown</button><button type="button" data-filter="Styles" aria-pressed="false">Styles</button><button type="button" data-filter="Data" aria-pressed="false">Data</button></div>
+ <p id="tally" role="status">77 formats</p>
+ <div id="examples">
+ <details data-group="Titles" open><summary><span>Title Case (AP)</span><small>Titles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>a train through the hills of kyoto</pre></div>
+ <div><small>Result</small><pre>A Train Through the Hills of Kyoto</pre></div></div></details>
+ <details data-group="Code"><summary><span>Slug</span><small>Code</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>A Quiet Morning in Kyoto</pre></div>
+ <div><small>Result</small><pre>a-quiet-morning-in-kyoto</pre></div></div></details>
+ <details data-group="Cleanup"><summary><span>Remove Duplicate Lines</span><small>Cleanup</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto&#10;Osaka&#10;Kyoto&#10;Nara</pre></div>
+ <div><small>Result</small><pre>Kyoto&#10;Osaka&#10;Nara</pre></div></div></details>
+ <details data-group="Writing"><summary><span>Smart Quotes</span><small>Writing</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>"All aboard," she said.</pre></div>
+ <div><small>Result</small><pre>“All aboard,” she said.</pre></div></div></details>
+ <details data-group="Code"><summary><span>Format JSON</span><small>Code</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>{"stop":"Kyoto","track":5}</pre></div>
+ <div><small>Result</small><pre>{&#10;  "track" : 5,&#10;  "stop" : "Kyoto"&#10;}</pre></div></div></details>
+ <details data-group="Markdown"><summary><span>Markdown Unordered List</span><small>Markdown</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Camera&#10;Passport&#10;Tickets</pre></div>
+ <div><small>Result</small><pre>* Camera&#10;* Passport&#10;* Tickets&#10;</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Script</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Bon voyage</pre></div>
+ <div><small>Result</small><pre>ℬℴ𝓃 𝓋ℴ𝓎𝒶ℊℯ</pre></div></div></details>
+ <details data-group="Data"><summary><span>Base64 Encoded</span><small>Data</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto</pre></div>
+ <div><small>Result</small><pre>S3lvdG8=</pre></div></div></details>
+ <details data-group="Titles"><summary><span>Title Case (Chicago)</span><small>Titles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>a train through the hills of kyoto</pre></div>
+ <div><small>Result</small><pre>A Train through the Hills of Kyoto</pre></div></div></details>
+ <details data-group="Titles"><summary><span>Title Case (MLA)</span><small>Titles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>a train through the hills of kyoto</pre></div>
+ <div><small>Result</small><pre>A Train through the Hills of Kyoto</pre></div></div></details>
+ <details data-group="Titles"><summary><span>Title Case (APA)</span><small>Titles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>a train through the hills of kyoto</pre></div>
+ <div><small>Result</small><pre>A Train Through the Hills of Kyoto</pre></div></div></details>
+ <details data-group="Titles"><summary><span>Title Case (AMA)</span><small>Titles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>a train through the hills of kyoto</pre></div>
+ <div><small>Result</small><pre>A Train Through the Hills of Kyoto</pre></div></div></details>
+ <details data-group="Titles"><summary><span>Title Case (Bluebook)</span><small>Titles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>a train through the hills of kyoto</pre></div>
+ <div><small>Result</small><pre>A Train Through the Hills of Kyoto</pre></div></div></details>
+ <details data-group="Titles"><summary><span>Title Case (Guardian)</span><small>Titles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>a train through the hills of kyoto</pre></div>
+ <div><small>Result</small><pre>A Train through the Hills of Kyoto</pre></div></div></details>
+ <details data-group="Titles"><summary><span>Title Case (New York Times)</span><small>Titles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>a train through the hills of kyoto</pre></div>
+ <div><small>Result</small><pre>A Train Through the Hills of Kyoto</pre></div></div></details>
+ <details data-group="Titles"><summary><span>Title Case (Wikipedia)</span><small>Titles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>a train through the hills of kyoto</pre></div>
+ <div><small>Result</small><pre>A Train Through the Hills of Kyoto</pre></div></div></details>
+ <details data-group="Writing"><summary><span>Sentence Case</span><small>Writing</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>doors closing. next stop, the coast.</pre></div>
+ <div><small>Result</small><pre>Doors closing. Next stop, the coast.</pre></div></div></details>
+ <details data-group="Writing"><summary><span>Uppercase</span><small>Writing</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Final call</pre></div>
+ <div><small>Result</small><pre>FINAL CALL</pre></div></div></details>
+ <details data-group="Writing"><summary><span>Lowercase</span><small>Writing</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>WINDOW SEAT</pre></div>
+ <div><small>Result</small><pre>window seat</pre></div></div></details>
+ <details data-group="Writing"><summary><span>Capitalise</span><small>Writing</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>save my seat</pre></div>
+ <div><small>Result</small><pre>Save my seat</pre></div></div></details>
+ <details data-group="Writing"><summary><span>Capitalise Words</span><small>Writing</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>notes from the road</pre></div>
+ <div><small>Result</small><pre>Notes From The Road</pre></div></div></details>
+ <details data-group="Writing"><summary><span>Straight Quotes</span><small>Writing</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>“All aboard,” she said.</pre></div>
+ <div><small>Result</small><pre>"All aboard," she said.</pre></div></div></details>
+ <details data-group="Writing"><summary><span>Hashtags</span><small>Writing</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto Travel Photography</pre></div>
+ <div><small>Result</small><pre> #Kyoto #Travel #Photography</pre></div></div></details>
+ <details data-group="Writing"><summary><span>Count Words</span><small>Writing</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>The last train leaves at midnight.</pre></div>
+ <div><small>Result</small><pre>6</pre></div></div></details>
+ <details data-group="Writing"><summary><span>Count Characters</span><small>Writing</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto by rail</pre></div>
+ <div><small>Result</small><pre>13</pre></div></div></details>
+ <details data-group="Writing"><summary><span>Count Characters (Exc. Whitespace)</span><small>Writing</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto by rail</pre></div>
+ <div><small>Result</small><pre>11</pre></div></div></details>
+ <details data-group="Writing"><summary><span>Count Lines</span><small>Writing</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto&#10;Osaka&#10;&#10;Nara</pre></div>
+ <div><small>Result</small><pre>4</pre></div></div></details>
+ <details data-group="Writing"><summary><span>Count Lines (Exc. Blanks)</span><small>Writing</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto&#10;Osaka&#10;&#10;Nara</pre></div>
+ <div><small>Result</small><pre>3</pre></div></div></details>
+ <details data-group="Cleanup"><summary><span>Remove Empty Lines</span><small>Cleanup</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto&#10;&#10;Osaka&#10;&#10;Nara</pre></div>
+ <div><small>Result</small><pre>Kyoto&#10;Osaka&#10;Nara</pre></div></div></details>
+ <details data-group="Cleanup"><summary><span>Trim Whitespace per Line</span><small>Cleanup</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>   Kyoto&#10; Osaka&#32;&#32;&#32;&#10;  Nara</pre></div>
+ <div><small>Result</small><pre>Kyoto&#10;Osaka&#10;Nara</pre></div></div></details>
+ <details data-group="Cleanup"><summary><span>Collapse Repeated Spaces</span><small>Cleanup</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Platform    5     West</pre></div>
+ <div><small>Result</small><pre>Platform 5 West</pre></div></div></details>
+ <details data-group="Cleanup"><summary><span>Trim Whitespace</span><small>Cleanup</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>   Reserved seat&#32;&#32;&#32;</pre></div>
+ <div><small>Result</small><pre>Reserved seat</pre></div></div></details>
+ <details data-group="Cleanup"><summary><span>Strip Whitespace</span><small>Cleanup</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>K Y O T O</pre></div>
+ <div><small>Result</small><pre>KYOTO</pre></div></div></details>
+ <details data-group="Cleanup"><summary><span>Remove Line Breaks</span><small>Cleanup</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>KYO-&#10;2026-&#10;042</pre></div>
+ <div><small>Result</small><pre>KYO-2026-042</pre></div></div></details>
+ <details data-group="Cleanup"><summary><span>Normalize Line Endings</span><small>Cleanup</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto\r\nOsaka\rNara</pre></div>
+ <div><small>Result</small><pre>Kyoto\nOsaka\nNara</pre></div></div></details>
+ <details data-group="Cleanup"><summary><span>Strip HTML</span><small>Cleanup</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>&lt;em&gt;Next stop&lt;/em&gt; is &lt;b&gt;Kyoto&lt;/b&gt;.</pre></div>
+ <div><small>Result</small><pre>Next stop is Kyoto.</pre></div></div></details>
+ <details data-group="Cleanup"><summary><span>Sort Lines</span><small>Cleanup</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Osaka&#10;Kyoto&#10;Nara</pre></div>
+ <div><small>Result</small><pre>Kyoto&#10;Nara&#10;Osaka</pre></div></div></details>
+ <details data-group="Cleanup"><summary><span>Sort Lines Reverse</span><small>Cleanup</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Osaka&#10;Kyoto&#10;Nara</pre></div>
+ <div><small>Result</small><pre>Osaka&#10;Nara&#10;Kyoto</pre></div></div></details>
+ <details data-group="Code"><summary><span>Camel Case</span><small>Code</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>next departure time</pre></div>
+ <div><small>Result</small><pre>nextDepartureTime</pre></div></div></details>
+ <details data-group="Code"><summary><span>Snake Case</span><small>Code</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>next departure time</pre></div>
+ <div><small>Result</small><pre>next_departure_time</pre></div></div></details>
+ <details data-group="Code"><summary><span>Pascal Case</span><small>Code</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>next departure time</pre></div>
+ <div><small>Result</small><pre>NextDepartureTime</pre></div></div></details>
+ <details data-group="Code"><summary><span>Kebab Case</span><small>Code</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>next departure time</pre></div>
+ <div><small>Result</small><pre>next-departure-time</pre></div></div></details>
+ <details data-group="Code"><summary><span>URL Encoded</span><small>Code</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Café by the station</pre></div>
+ <div><small>Result</small><pre>Caf%C3%A9%20by%20the%20station</pre></div></div></details>
+ <details data-group="Code"><summary><span>URL Decoded</span><small>Code</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Caf%C3%A9%20by%20the%20station</pre></div>
+ <div><small>Result</small><pre>Café by the station</pre></div></div></details>
+ <details data-group="Code"><summary><span>Minify JSON</span><small>Code</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>{&#10;  "stop": "Kyoto",&#10;  "track": 5&#10;}</pre></div>
+ <div><small>Result</small><pre>{"track":5,"stop":"Kyoto"}</pre></div></div></details>
+ <details data-group="Markdown"><summary><span>Markdown Ordered List</span><small>Markdown</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Buy tickets&#10;Find the platform&#10;Board</pre></div>
+ <div><small>Result</small><pre>1. Buy tickets&#10;2. Find the platform&#10;3. Board&#10;</pre></div></div></details>
+ <details data-group="Markdown"><summary><span>Markdown Blockquote</span><small>Markdown</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>The train slips away.&#10;The mountains stay.</pre></div>
+ <div><small>Result</small><pre>&gt; The train slips away.&#10;&gt; The mountains stay.&#10;</pre></div></div></details>
+ <details data-group="Markdown"><summary><span>Markdown Code Block</span><small>Markdown</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>let stop = "Kyoto"</pre></div>
+ <div><small>Result</small><pre>    let stop = "Kyoto"&#10;</pre></div></div></details>
+ <details data-group="Markdown"><summary><span>Markdown to HTML</span><small>Markdown</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Next stop **Kyoto**.</pre></div>
+ <div><small>Result</small><pre>&lt;p&gt;Next stop &lt;strong&gt;Kyoto&lt;/strong&gt;.&lt;/p&gt;</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Small Caps</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Last train</pre></div>
+ <div><small>Result</small><pre>Lᴀsᴛ ᴛʀᴀɪɴ</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Italic</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>On the road</pre></div>
+ <div><small>Result</small><pre>𝘖𝘯 𝘵𝘩𝘦 𝘳𝘰𝘢𝘥</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Bold (Serif)</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Departures</pre></div>
+ <div><small>Result</small><pre>𝐃𝐞𝐩𝐚𝐫𝐭𝐮𝐫𝐞𝐬</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Bold (Sans-serif)</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Departures</pre></div>
+ <div><small>Result</small><pre>𝗗𝗲𝗽𝗮𝗿𝘁𝘂𝗿𝗲𝘀</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Italic Bold (Serif)</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Express</pre></div>
+ <div><small>Result</small><pre>𝑬𝒙𝒑𝒓𝒆𝒔𝒔</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Italic Bold (Sans-serif)</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Express</pre></div>
+ <div><small>Result</small><pre>𝙀𝙭𝙥𝙧𝙚𝙨𝙨</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Gothic</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Midnight</pre></div>
+ <div><small>Result</small><pre>𝔐𝔦𝔡𝔫𝔦𝔤𝔥𝔱</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Strikethrough</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Delayed</pre></div>
+ <div><small>Result</small><pre>D̶e̶l̶a̶y̶e̶d̶</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Letters in Squares (Filled)</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>East</pre></div>
+ <div><small>Result</small><pre>🅴🅰🆂🆃</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Letters in Squares (Outline)</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>East</pre></div>
+ <div><small>Result</small><pre>🄴🄰🅂🅃</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Letters in Circles (Filled)</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>West</pre></div>
+ <div><small>Result</small><pre>🅦🅔🅢🅣</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Letters in Circles (Outline)</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>West</pre></div>
+ <div><small>Result</small><pre>Ⓦⓔⓢⓣ</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Upside Down</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Turn around</pre></div>
+ <div><small>Result</small><pre>┴nɹu ɐɹonup</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Clap Case</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Mind the gap</pre></div>
+ <div><small>Result</small><pre>Mind 👏 the 👏 gap</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Emoji</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>train coffee sushi</pre></div>
+ <div><small>Result</small><pre>🛤 ☕ 🍣</pre></div></div><p class="note">This example can vary each time you run it.</p></details>
+ <details data-group="Styles"><summary><span>Mocking Spongebob</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>just one more stop</pre></div>
+ <div><small>Result</small><pre>juST ONe mOrE sTOP</pre></div></div><p class="note">This example can vary each time you run it.</p></details>
+ <details data-group="Styles"><summary><span>Reversed</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto</pre></div>
+ <div><small>Result</small><pre>otoyK</pre></div></div></details>
+ <details data-group="Styles"><summary><span>Shuffled</span><small>Styles</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Departure</pre></div>
+ <div><small>Result</small><pre>reureaDpt</pre></div></div><p class="note">This example can vary each time you run it.</p></details>
+ <details data-group="Data"><summary><span>Base64 Decoded</span><small>Data</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>S3lvdG8=</pre></div>
+ <div><small>Result</small><pre>Kyoto</pre></div></div></details>
+ <details data-group="Data"><summary><span>ROT13</span><small>Data</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Next stop</pre></div>
+ <div><small>Result</small><pre>Arkg fgbc</pre></div></div></details>
+ <details data-group="Data"><summary><span>SHA-256</span><small>Data</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto</pre></div>
+ <div><small>Result</small><pre>d2e84058c20a36430329a99366cf3611c964c765a8b914c43ff79f9a54d71799</pre></div></div></details>
+ <details data-group="Data"><summary><span>SHA-384</span><small>Data</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto</pre></div>
+ <div><small>Result</small><pre>622c0a82645705d5cc637d9fa0ada491fd8e5543c1d4f98cb64f6dfa56656351085a3f93d69af9496ac726dd091f6643</pre></div></div></details>
+ <details data-group="Data"><summary><span>SHA-512</span><small>Data</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto</pre></div>
+ <div><small>Result</small><pre>679f9a4501961a7b71f699bad28c2adf70d9b49c6ef5dd763bb7c2217d4d561dad6afd37dbc61b9b2bd48c5f43e4dc1ea97eff0aeda58bf7209584b47dd01903</pre></div></div></details>
+ <details data-group="Data"><summary><span>SHA-224</span><small>Data</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto</pre></div>
+ <div><small>Result</small><pre>8efd26854d257cfe14132ab44330bbefa07f28dc8e0c044cf2507143</pre></div></div></details>
+ <details data-group="Data"><summary><span>SHA-1</span><small>Data</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto</pre></div>
+ <div><small>Result</small><pre>c06f6a7b35765aad4396bb57a4f385a14a97c700</pre></div></div></details>
+ <details data-group="Data"><summary><span>MD5</span><small>Data</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto</pre></div>
+ <div><small>Result</small><pre>492379b2b8f7ac3f7cc8e0ca6254f4b1</pre></div></div></details>
+ <details data-group="Data"><summary><span>MD4</span><small>Data</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto</pre></div>
+ <div><small>Result</small><pre>0f5500cbaed41c5d253620f2dc244dfb</pre></div></div></details>
+ <details data-group="Data"><summary><span>MD2</span><small>Data</small></summary>
+ <div class="comparison"><div><small>Input</small><pre>Kyoto</pre></div>
+ <div><small>Result</small><pre>1bd7584ab20936da66ddc3f874a91390</pre></div></div></details>
+ </div>
+ <div class="no-matches" hidden><p>Try a format name like Slug or clear the filters.</p><button class="btn outline" id="clear-filters" type="button">Show all formats</button></div>
+ <button type="button" id="more-formats" class="btn outline" hidden>Show all 77 formats</button>
+</section>
+ <div class="chapters"><section id="scratchpad"><div class="split wrap chapter">
+ <div class="copy"><span class="label">Scratchpad</span><h2>Compare changes side by side.</h2><p>Paste a paragraph, then search for a format or flow. Switch between a list and a grid, filter by favourites and jump back to recent formats. Preview, select, copy or share the result. Choose Use as Input to keep going, with Undo and Redo along the way.</p><p>On a connected keyboard, press ⌘F, search, then press Return to preview. ⇧⌘Return makes the preview your input.</p><a class="more" href="../help/#keyboard">Keyboard reference <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+ <figure><img src="../assets/studio/screens/mac.webp" alt="Text Case Scratchpad on Mac" class="visual" loading="lazy"></figure></div></section>
+<section id="build-flows"><div class="split wrap chapter">
+ <div class="copy"><span class="label">Flows</span><h2>Keep the steps that matter.</h2><p>Start from scratch or try Clean Pasted Text, Prepare a Headline, Clean a List, Make a URL Slug or Quote for Markdown. Paste your own example and copy the result before saving an editable flow.</p><p>Reorder steps, switch them on or off and see the output after each one. Add a prefix or suffix. Split or join lines. Replace or remove the first, last or every occurrence of a phrase.</p><a class="more" href="../#flows">Download starter flows <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+ <figure><img src="../assets/studio/screens/flow.webp" alt="Four editable steps in the iPad flow builder" class="visual" loading="lazy"></figure></div></section>
+<section id="ai"><div class="split wrap chapter">
+ <div class="copy"><span class="label">AI Transform</span><h2>Write the instruction once.</h2><p>Ask for a one-off change in Scratchpad, then review the result. For work you repeat, save a named prompt in AI Formats. A flow keeps its own copy of the instruction, so you can edit the original independently.</p><p>Run AI steps in Text Case or Shortcuts. Generation uses the on-device model and needs a supported device with Apple Intelligence enabled and the model available. Review the output before sharing it.</p><a class="more" href="../help/#ai">How to save an AI format <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+ <figure><img src="../assets/studio/screens/preset.webp" alt="The New AI Format editor on Mac" class="visual" loading="lazy"></figure></div></section>
+<section id="automation"><div class="split wrap chapter">
+ <div class="copy"><span class="label">Integration</span><h2>Take your edits into other apps.</h2><p>On iPhone or iPad, choose Format Text from the share sheet and customise which formats and flows it shows. On Mac, select text and use a supported macOS Service, or open the clipboard picker from the menu bar.</p><p>Use Format Text with Flow in Shortcuts, including flows with AI steps. On iPhone and iPad, use Settings → Add to Siri to give an individual format a voice command. For flows with AI, use Shortcuts or the main app.</p><a class="more" href="../help/#automation">Set up a Shortcut <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+ <figure><img src="../assets/studio/screens/duo.webp" alt="Scratchpad on the outer display of iPhone Duo" class="visual" loading="lazy"></figure></div></section>
+<section id="storage"><div class="split wrap chapter">
+ <div class="copy"><span class="label">Flow Storage</span><h2>Share the recipe.</h2><p>Use iCloud Drive to sync flows where available. Export a single .textcaseflow file or back up the whole collection. Open it in Files or Finder, or drop it on the Flows list, to import an editable copy.</p><p>Flow Storage shows your storage status and recovery options. Check the contents of a flow before sharing it, including any saved instructions.</p><a class="more" href="../help/#storage">Backups and recovery <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+ <figure><img src="../assets/studio/screens/clean.webp" alt="Clean a List flow template on iPhone" class="visual" loading="lazy"></figure></div></section></div>
+ <section id="settings" class="wrap settings">
+ <span class="label">Personalisation</span><h2>Make it <em>yours.</em></h2>
+ <div class="setting-list"><div><h3>Appearance</h3><p>Pick a theme, a light or dark appearance and a separate icon. Keep the colours you assigned to formats and flows or use the theme colours.</p><a class="more" href="../#themes">Try the four themes <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+ <div><h3>Personal dictionary</h3><p>Keep the spelling of product names, people and acronyms in your sentence and title case results. Add your own entries in Manage Custom Nouns.</p><a class="more" href="../help/#settings">Customise your workspace <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+ <div><h3>Statistics</h3><p>See which formats you use most often. Export your usage statistics as CSV or JSON, or reset them in Settings.</p><a class="more" href="../help/#settings">Read the guide <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></div>
+ <div class="note-box"><div><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="5" width="22" height="14" rx="2"/><path d="M5 9h.1M9.5 9h.1M14 9h.1M18.5 9h.1M5 12h.1M9.5 12h.1M14 12h.1M18.5 12h.1M7 15.5h10"/></svg> <strong>Prefer the terminal?</strong> The standalone Text Case command-line tool is distributed separately.</div><a class="more" href="https://github.com/chrishannah/textcase-cli">CLI on GitHub <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+ </section>
+<section id="download" class="closer"><div class="wrap">
+  <img src="../assets/studio/capital.webp" alt="" class="key edge1" width="520" height="520" loading="lazy"><img src="../assets/studio/lower.webp" alt="" class="key edge2" width="520" height="520" loading="lazy"><img src="../assets/studio/command.webp" alt="" class="key edge3" width="520" height="520" loading="lazy"><img src="../assets/studio/hash.webp" alt="" class="key edge4" width="520" height="520" loading="lazy">
+  <h2>Get <em>Text Case.</em></h2>
+  <p>One purchase for iPhone and iPad. A separate purchase for Mac.</p>
+  <div class="buy"><a class="btn solid" href="https://apps.apple.com/app/id1407730596"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="1.8" width="13" height="20.4" rx="3.2"/><path d="M10.5 4.5h3m-3 15h3"/></svg>iPhone &amp; iPad</a><a class="btn outline" href="https://apps.apple.com/app/id1492174677"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="1.8" y="3" width="20.4" height="14.5" rx="2.3"/><path d="M12 18v3.2M8.4 21.2h7.2"/></svg>Mac App Store</a></div><small>Requires iOS, iPadOS or macOS 26 or later. No subscription.</small></div></section>
 </main>
-<footer class="site-footer"><div class="wrap footer-grid">
-  <a class="brand" href="../"><span class="twin-pages" aria-hidden="true"><i></i><i></i></span>Text Case</a>
-  <nav aria-label="Footer"><a href="../release-notes/">Release Notes</a><a href="../press/">Press Kit</a><a href="../help/">Support</a><a href="https://chrishannah.me/apps/text-case/privacy-policy">Privacy</a></nav>
-  <p>Made by <a href="https://chrishannah.me/">Chris Hannah</a>.</p>
+<footer><div class="wrap">
+  <div class="base"><a class="mark" href="../"><img src="../assets/icon.png" alt="" width="40" height="40">Text Case</a><nav aria-label="Footer">
+  <a href="../features/#formats">All formats</a>
+  <a href="../release-notes/">Release notes</a><a href="../press/">Press kit</a>
+  <a href="../help/">Support</a><a href="https://chrishannah.me/apps/text-case/privacy-policy">Privacy</a></nav></div>
+  <div class="fine"><span>Made by <a href="https://chrishannah.me/">Chris Hannah</a></span>
+  <div class="prefs"><label>Theme <select data-theme aria-label="Site theme"><option value="signature">Signature</option><option value="plum">Plum</option><option value="ember">Ember</option><option value="woodland">Woodland</option></select></label>
+  <label><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 0 0 0 18Z"/></svg><select data-mode aria-label="Site appearance"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label></div></div>
 </div></footer>
+
 </body>
 </html>
